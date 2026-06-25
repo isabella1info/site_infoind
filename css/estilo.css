@@ -1,0 +1,155 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+
+body{
+    font-family: Arial;
+    background-color: #dddddd;
+}
+
+header{
+    background-color: green;
+    color: rgb(244, 244, 244);
+    text-align: center;
+    padding: 20px;
+   
+}
+
+nav ul{
+    justify-content: center;
+    margin-top: 10px;
+    list-style-type: none;
+    gap: 20px;
+   display: flex;
+   padding: 20px;
+    
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+}
+
+main{
+    width: 80%;
+    margin: 20px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+section{
+    background-color: white;
+    padding: 25px;
+}
+
+#info{
+    background: linear-gradient(to right, green, red);
+    color: white;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+.bn{
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin-top: 2%;
+    padding: 10px;
+    text-decoration: none;
+    align-self: center;
+}
+
+.btn{
+    
+    background-color: red;
+    color: white;
+    padding: 10px;
+    margin-top: 2%;
+    padding: 10px;
+    width: 90px;
+    height: 90px;
+    
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+
+}
+
+.grid{
+    display: flex;
+    background-color: #d9d9d9;
+    padding: 20px;
+    text-align: center;
+    justify-content: center;
+    margin-right: 30px;
+    gap: 40px;
+}
+    
+
+.foto{
+    
+    width: 100px;
+    height: 100px;
+    border-radius: 50px;
+    margin: 40px;
+    background-size: cover;
+}
+
+#img1{
+    background-image: url("https://randomuser.me/api/portraits/men/32.jpg");
+      
+}
+
+#img2{
+    background-image: url("https://randomuser.me/api/portraits/women/44.jpg");
+}
+
+#img3{
+    background-image: url("https://randomuser.me/api/portraits/men/65.jpg");
+}
+
+
+footer{
+    background-color: green;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    
+}
+
+footer a{
+   text-decoration-style: none;
+}
+
+.info a {
+margin-top: 7px;
+}
+
+#inscricao{
+    display: flex;
+   align-items: center;
+   flex-direction: column;
+   gap: 20px;
+   
+   
+}
+
+#inscricao h2
+{
+    text-align: center;
+}
+
+#centro{ 
+   flex-direction: row;
+   justify-content: space-between;  
+   gap: 90px;
+   
+}
